@@ -8,25 +8,33 @@
   <meta name="description" content="Explore Shailesh Jadhav’s Microsoft Fabric and Azure work, try a retail data pipeline, and see his Python and web projects. Based in Pune, India.">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/Poppins_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/DMMono_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/shailesh.webp" as="image">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=motion2">
   <script>
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !location.hash) {
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && (!location.hash || location.hash === '#home')) {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
       document.documentElement.classList.add('intro');
-      window.introSafety = setTimeout(() => document.documentElement.classList.remove('intro'), 3250);
+      window.introSafety = setTimeout(() => document.documentElement.classList.remove('intro'), 8000);
     }
   </script>
   <script src="sample.js" defer></script>
   <script src="demos.js" defer></script>
-  <script src="site.js" defer></script>
+  <script src="site.js?v=motion2" defer></script>
   <script src="game.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#about">Skip to about me</a>
-  <div class="overture" aria-hidden="true"><div class="splash"><div class="name"></div><div class="transformed"></div><i></i></div></div>
+  <div class="overture">
+    <div class="splash" aria-hidden="true"><div class="name"></div><div class="transformed"></div><i></i></div>
+    <button type="button" class="skip-intro">Skip intro <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 8h11m-5-5 5 5-5 5"/></svg></button>
+  </div>
   <header id="topbar">
     <div class="nav-wrap">
-      <a href="#home" class="wordmark" aria-label="Shailesh Jadhav, home">Shailesh Jadhav<span>.</span></a>
+      <a href="#home" class="wordmark" aria-label="Shailesh Jadhav, home" title="Replay intro">Shailesh Jadhav<span>.</span></a>
       <button type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu" class="menu-toggle"><span></span><span></span></button>
       <nav id="menu" aria-label="Main">
         <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#play">Play</a><a href="#contact">Contact</a>
@@ -47,6 +55,10 @@
           <a class="explore" aria-label="Scroll to explore" href="#about"><span>Scroll to explore</span><i aria-hidden="true"></i></a>
         </div>
       </div>
+      <button type="button" class="replay" hidden>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.5 10a8.5 8.5 0 1 1 1 7"/></svg>
+        Replay intro
+      </button>
     </section>
 
     <section id="about" class="about pad" aria-labelledby="about-title">
