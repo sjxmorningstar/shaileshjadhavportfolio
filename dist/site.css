@@ -202,8 +202,8 @@ summary::-webkit-details-marker{display:none}
 .address>div+div{border-top:1px solid var(--hair)}
 .address>div>span{display:block;margin-bottom:.5rem;letter-spacing:.1em}
 .address>div>a,.address>div>p{display:block;font-size:clamp(1.1rem,1.6vw,1.6rem);line-height:1.5;letter-spacing:-.037em;overflow-wrap:anywhere}
-.socials{gap:1.6rem}
-.socials a{gap:.55rem;padding:.52rem 0;font-size:1rem}
+.socials{flex-wrap:wrap;gap:.15rem clamp(1rem,2vw,1.6rem)}
+.socials a{gap:.55rem;padding:.52rem 0;min-height:2.75rem;font-size:1rem;white-space:nowrap}
 .socials svg{width:1.23rem;height:1.23rem}
 .address a:hover,footer a:hover{color:var(--accent)}
 footer{border-top:1px solid var(--hair);display:flex;justify-content:space-between;align-items:center;padding:2rem 0 calc(2rem + env(safe-area-inset-bottom));font-size:.9375rem;color:#c2c2c6}
